@@ -1,6 +1,6 @@
 # Behavioral & Alignment Round
 
-<sub>⬅ [Back to the Question Bank index](./README.md) · 📖 Deep dive: [`content/behavioral.md`](../README.md) · Part of **[awesome-ai-engineer-interview](../README.md)** — maintained by [Landed](https://landed.jobs)</sub>
+<sub>⬅ [Back to the Question Bank index](./README.md) · 📖 Rehearse it: [the six-week plan, project deep dive](../study-plans.md#the-six-week-plan) · Part of **[awesome-ai-engineer-interview](../README.md)** — maintained by [Landed](https://landed.jobs)</sub>
 
 > **11 questions.** Round 4d (45 min) — and at Anthropic, an added **safety/alignment debate**. This round is graded, not a warm-up: it tests whether you can reason about tradeoffs, own a real project end-to-end, disagree productively, and think seriously about AI safety. Structure answers with **STAR** (Situation · Task · Action · Result) and land a concrete, measured result. The alignment questions want a *reasoned position*, not a rehearsed slogan.
 
