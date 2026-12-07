@@ -124,6 +124,7 @@ If you read nothing else, read these.
 - 💻 [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — Apache-2.0 · 100+★ runnable RAG + agent apps to build portfolio pieces.
 - 🛠️ [Interview Answer Timer](https://makeinterview.com/en/tools/interview-answer-timer) — Hosted tool (software license not stated; stars not applicable). Time two practice answers and compare a self-marked evidence checklist; no login, recording, or AI scoring.
 - 🛠️ [Aethel practice](https://aethel.pro/practice) — Hosted tool (software license not stated; stars not applicable). Four typed or spoken questions about your own work for a Data and ML role, each checked in the browser against published scoring rules with your words quoted back; no account, nothing saved.
+- 🛠️ [Land the Lab](https://landthelab.com/companies) — Hosted site (proprietary; stars not applicable). Each AI company's loop round by round (length, format, AI-use policy, timeline), with the questions candidates reported in each round and when each was last asked, for 61 companies: e.g. [Anthropic](https://landthelab.com/companies/anthropic), [OpenAI](https://landthelab.com/companies/openai), [Cursor coding questions](https://landthelab.com/companies/cursor/coding-questions). Browsing is free; worked answers need a free account, and recent questions a credit or a paid plan.
 
 ## Question banks & competitor repos
 
